@@ -1,0 +1,203 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.register-container{
+  min-height:100vh;
+  display:flex;
+  font-family:Segoe UI,sans-serif;
+}
+
+.register-left{
+  flex:1;
+
+  background:linear-gradient(
+    135deg,
+    #0f172a,
+    #1d4ed8
+  );
+
+  color:white;
+
+  display:flex;
+  flex-direction:column;
+
+  justify-content:center;
+
+  padding:60px;
+}
+
+.register-left h1{
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.register-left h2{
+  font-size:30px;
+  margin-bottom:15px;
+}
+
+.register-left p{
+  color:#cbd5e1;
+  line-height:1.8;
+}
+
+.register-right{
+  flex:1;
+
+  background:#f8fafc;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.register-card{
+  width:520px;
+
+  background:white;
+
+  padding:40px;
+
+  border-radius:20px;
+
+  box-shadow:
+  0 15px 35px
+  rgba(0,0,0,.08);
+}
+
+.register-card h2{
+  color:#111827;
+}
+
+.subtitle{
+  color:#64748b;
+  margin:10px 0 25px;
+}
+
+.input-group{
+  margin-bottom:15px;
+}
+
+.input-group label{
+  display:block;
+  margin-bottom:8px;
+  font-weight:600;
+}
+
+.input-group input{
+  width:100%;
+  height:52px;
+
+  border:1px solid #cbd5e1;
+
+  border-radius:10px;
+
+  padding:0 15px;
+}
+
+.password-box{
+  position:relative;
+}
+
+.eye-btn{
+  position:absolute;
+  right:15px;
+  top:15px;
+
+  cursor:pointer;
+}
+
+.password-rules{
+  background:#f8fafc;
+
+  padding:12px;
+
+  border-radius:10px;
+
+  margin-bottom:15px;
+
+  border:1px solid #e2e8f0;
+}
+
+.password-rules h4{
+  margin-bottom:8px;
+}
+
+.password-rules div{
+  color:#64748b;
+  margin-bottom:5px;
+}
+
+.valid{
+  color:#16a34a !important;
+  font-weight:600;
+}
+
+.role-section{
+  margin-bottom:20px;
+}
+
+.role-section label{
+  display:block;
+  margin-bottom:8px;
+  font-weight:600;
+}
+
+.role-section select{
+  width:100%;
+  height:50px;
+
+  border:1px solid #cbd5e1;
+  border-radius:10px;
+
+  padding:0 10px;
+}
+
+.register-btn{
+  width:100%;
+  height:52px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:#2563eb;
+
+  color:white;
+
+  font-weight:700;
+
+  cursor:pointer;
+}
+
+.register-btn:hover{
+  background:#1d4ed8;
+}
+
+.error-box{
+  background:#fee2e2;
+  color:#dc2626;
+
+  padding:12px;
+
+  border-radius:8px;
+
+  margin-bottom:15px;
+}
+
+.register-footer{
+  text-align:center;
+  margin-top:20px;
+}
+
+.register-footer a{
+  margin-left:6px;
+
+  text-decoration:none;
+
+  color:#2563eb;
+  font-weight:700;
+}

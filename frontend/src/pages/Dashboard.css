@@ -1,0 +1,247 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f1f5f9;
+}
+
+.dashboard {
+  padding: 30px;
+}
+
+.dashboard-header {
+  margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+  color: #0f172a;
+  margin-bottom: 5px;
+}
+
+.dashboard-header p {
+  color: #64748b;
+}
+
+/* Stats Cards */
+
+.cards {
+  display: grid;
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(240px, 1fr)
+    );
+
+  gap: 20px;
+}
+
+.card {
+  background: white;
+
+  border-radius: 16px;
+
+  padding: 25px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  box-shadow:
+    0 4px 15px
+    rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 10px 25px
+    rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 34px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Card Colors */
+
+.total-users {
+  border-left: 6px solid #2563eb;
+}
+
+.students {
+  border-left: 6px solid #16a34a;
+}
+
+.instructors {
+  border-left: 6px solid #f59e0b;
+}
+
+.admins {
+  border-left: 6px solid #dc2626;
+}
+
+/* Quick Actions */
+
+.quick-actions {
+  margin-top: 30px;
+
+  display: flex;
+
+  gap: 15px;
+
+  flex-wrap: wrap;
+}
+
+.quick-actions button {
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 22px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.quick-actions button:hover {
+  background: #1d4ed8;
+}
+
+/* Progress */
+
+.progress-container {
+  background: white;
+
+  margin-top: 30px;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 4px 15px
+    rgba(0, 0, 0, 0.08);
+}
+
+.progress-container h2 {
+  margin-bottom: 20px;
+}
+
+.progress-item {
+  margin-bottom: 20px;
+}
+
+.progress-item span {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-weight: 600;
+}
+
+.progress-bar {
+  width: 100%;
+
+  height: 12px;
+
+  background: #e2e8f0;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 20px;
+}
+
+.student-fill {
+  background: #16a34a;
+}
+
+.instructor-fill {
+  background: #f59e0b;
+}
+
+.admin-fill {
+  background: #dc2626;
+}
+
+/* Table */
+
+.recent-users {
+  background: white;
+
+  margin-top: 30px;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 4px 15px
+    rgba(0, 0, 0, 0.08);
+}
+
+.recent-users h2 {
+  margin-bottom: 20px;
+}
+
+.recent-users table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.recent-users th {
+  background: #f1f5f9;
+
+  padding: 14px;
+
+  text-align: left;
+}
+
+.recent-users td {
+  padding: 14px;
+
+  border-bottom:
+    1px solid #e5e7eb;
+}
+
+.recent-users tr:hover {
+  background: #f8fafc;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 15px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-actions {
+    flex-direction: column;
+  }
+
+  .quick-actions button {
+    width: 100%;
+  }
+}
